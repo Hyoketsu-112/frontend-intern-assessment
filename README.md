@@ -8,11 +8,11 @@ Converted from the provided HTML into a Next.js App Router project with Tailwind
 
 ## Repository
 
-- Public GitHub repository: ADD_YOUR_PUBLIC_GITHUB_REPO_URL_HERE
+- Public GitHub repository: [(https://github.com/Hyoketsu-112/frontend-intern-assessment)]
 
 ## Figma Reference
 
-- Figma file: ADD_FIGMA_LINK_HERE
+- Figma file: [(https://www.figma.com/design/wuqCLkK1feTgB6xxSRRwZu/Frontend-Intern-Assessment?node-id=0-1&p=f&t=qxnAKp4Ael8QtLYz-0)]
 
 ## Stack
 
