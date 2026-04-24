@@ -12,7 +12,7 @@ Converted from the provided HTML into a Next.js App Router project with Tailwind
 
 ## Figma Reference
 
-- Figma file: [(https://www.figma.com/design/wuqCLkK1feTgB6xxSRRwZu/Frontend-Intern-Assessment?node-id=0-1&p=f&t=qxnAKp4Ael8QtLYz-0)]
+- Figma file: [https://www.figma.com/design/wuqCLkK1feTgB6xxSRRwZu/Frontend-Intern-Assessment?node-id=0-1&p=f&t=qxnAKp4Ael8QtLYz-0]
 
 ## Stack
 
