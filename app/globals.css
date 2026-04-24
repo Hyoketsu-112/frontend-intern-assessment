@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a0a18;
+  --plum: #4a1240;
+  --coral: #e85d6a;
+  --blush: #f2c4c8;
+  --cream: #fdf6f0;
+  --lilac: #e8daf0;
+  --purple: #2c0922;
+  --dark: #1a0a18;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-nunito-body);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-nunito-body), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-nunito-heading), sans-serif;
+}
