@@ -4,7 +4,7 @@ Converted from the provided HTML into a Next.js App Router project with Tailwind
 
 ## Live URL
 
-- Live deployment: ADD_YOUR_VERCEL_OR_NETLIFY_URL_HERE
+- Live deployment: [(https://frontend-intern-assessment-2mmrfrjel.vercel.app/)]
 
 ## Repository
 
